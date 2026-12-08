@@ -1,0 +1,4 @@
+cours, excel
+Support technique, /Users/erivard/notes_de_cours/support/template/horaire.xlsx
+Mégadonnées, /Users/erivard/notes_de_cours/nosql/template/horaire.xlsx
+Applications mobile 1, /Users/erivard/notes_de_cours/mobile1/template/horaire.xlsx
